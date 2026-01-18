@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jangan Pergi 😭</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive;
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .card {
+      position: relative;
+      background: white;
+      width: 90%;
+      max-width: 360px;
+      margin: auto;
+      top: 50%;
+      transform: translateY(-50%);
+      padding: 25px;
+      border-radius: 25px;
+      text-align: center;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #ff6b81;
+      font-size: 22px;
+    }
+
+    p {
+      font-size: 15px;
+      color: #444;
+    }
+
+    .emoji {
+      position: absolute;
+      font-size: 55px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .emoji:active {
